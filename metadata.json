@@ -1,0 +1,6 @@
+{
+  "name": "Hisaab Bol – Aapka Kaam, Aapka Hisaab",
+  "description": "Multilingual voice-first personal work and earnings diary for India's home-based women workers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

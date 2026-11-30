@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #FAF8F5;
+    --bg-surface: #FFFFFF;
+    --text-primary: #1F122B;
+    --text-muted: #5C4E69;
+    --brand-purple: #4A1D6B;
+    --brand-purple-hover: #3B1557;
+    --brand-yellow: #F5B700;
+    --brand-yellow-hover: #E0A600;
+  }
+
+  html {
+    font-family:
+      'Plus Jakarta Sans',
+      'Noto Sans Devanagari',
+      'Noto Sans Bengali',
+      'Noto Sans Gujarati',
+      'Noto Sans Tamil',
+      'Noto Sans Telugu',
+      'Noto Sans Kannada',
+      'Noto Sans Malayalam',
+      'Noto Sans Oriya',
+      'Noto Sans Gurmukhi',
+      system-ui,
+      -apple-system,
+      sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--bg-canvas);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
